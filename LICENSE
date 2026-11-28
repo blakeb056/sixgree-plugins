@@ -1,0 +1,43 @@
+Sixgree plugins licence
+
+Copyright (c) 2026 Blake Burford. All rights reserved.
+
+The Sixgree plugins in this repository are free to download and use with
+Sixgree. They are not open source.
+
+1. What you may do. You may download, install and use these plugins, free of
+   charge, with Sixgree, for yourself or your work, on any computers you use.
+
+2. What you may not do. Without written permission from Blake Burford, you may
+   not:
+   a. copy, modify, translate or adapt the plugins or any part of them, or make
+      anything based on them;
+   b. sell, rent, lend, share, publish, sublicense or otherwise distribute the
+      plugins or any part of them, on their own or inside another product or
+      service, including a hosted or online one;
+   c. decompile, disassemble or reverse engineer the plugins, except where the
+      law allows it despite this restriction;
+   d. remove or change any copyright notice, trademark or this licence;
+   e. use the name "Sixgree", its logo or its icon for any other product,
+      service or company.
+
+3. Earlier versions. Plugin versions up to and including 1.0.12 were released
+   under the MIT License. Anyone who already received one of those versions
+   keeps the rights the MIT License gave them for that version. This licence
+   applies to every later version.
+
+4. Other people's software. The plugins use software by others (for example
+   Playwright, Pillow and requests), each under its own licence, which applies
+   to that software.
+
+5. No warranty. THE PLUGINS ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+   EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+   MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO
+   EVENT SHALL THE AUTHOR OR COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES
+   OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE,
+   ARISING FROM, OUT OF OR IN CONNECTION WITH THE PLUGINS OR THE USE OF OR
+   OTHER DEALINGS IN THE PLUGINS.
+
+6. Ending. If you break this licence, your right to use the plugins ends.
+
+Questions or permission requests: https://sixgree.com/about/
