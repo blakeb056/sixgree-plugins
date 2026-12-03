@@ -14,7 +14,9 @@ This repo holds the official plugin list (`catalog.json`) and the packages it po
 
 Install either scanner or both. With only Manual scan, every circle scan is by hand.
 
-The scanners (1.1.0 and later) need **Sixgree 2.10.2 or later**: update the app first (Settings → Updates). A scanner you already have installed keeps working in the version of Sixgree you have.
+The scanners (1.2.1) need **Sixgree 2.12.0 or later**: update the app first (Settings → Updates). A scanner you already have installed keeps working in the version of Sixgree you have.
+
+1.2.1 adds Read the whole profile and Read my own page (both off until you ask for them), and a company scan whose page can't be read now says so instead of reporting nobody there.
 
 ## Read this before installing a scanner
 
