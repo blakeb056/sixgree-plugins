@@ -46,6 +46,21 @@
       "url": "https://raw.githubusercontent.com/blakeb056/sixgree-plugins/main/packages/linkedin-browser-1.0.1.sgplugin",
       "sha256": "a8b35d9c1ac61e3e590b306e8d3d061e27fb3f68c66ef456dd58ac6ec58800bf",
       "size": 1391
+    },
+    {
+      "id": "ai-assistants",
+      "name": "AI assistants",
+      "version": "1.0.0",
+      "about": "Lets an AI app on this computer, such as Claude Desktop, Claude Code, Cursor or VS Code, ask your network questions, like who can get you into a company. One click connects each app in Settings → AI assistants, with a key of its own. It can only read.",
+      "risk": "This is the one way your network leaves this computer. When you ask your assistant something, the people it reads go to the company that runs that AI, such as Anthropic or OpenAI: their names, jobs and places. Last names are cut to a letter and your notes are left out unless you turn them on. It can’t scan, message, connect or change anything, and Settings lists every question with exactly what it was given.",
+      "kind": "feature",
+      "unlocks": [
+        "mcp"
+      ],
+      "sixgree": ">=2.13.0",
+      "url": "https://raw.githubusercontent.com/blakeb056/sixgree-plugins/main/packages/ai-assistants-1.0.0.sgplugin",
+      "sha256": "04329088e4d08fe3aede66d9ac57f5b40565578b03ebf3ff60e5e4721fe9bace",
+      "size": 1692
     }
   ]
 }
