@@ -11,7 +11,7 @@ This repo holds the official plugin list (`catalog.json`) and the packages it po
 | **Auto scan** (`auto-scan`) | Reads the circles of people you know on LinkedIn by itself: it turns the pages on its own. Also brings Auto scan, Auto connect, Check for new and Dev mode. |
 | **Manual scan** (`manual-scan`) | Reads those circles while you page through them yourself: you scroll each page and click Next, and it reads as you go, with chimes. |
 | **LinkedIn browser** (`linkedin-browser`) | Adds a LinkedIn tab inside Sixgree (Feed, Messaging, Notifications, Jobs). |
-| **AI assistants** (`ai-assistants`) | Lets an AI app on your computer (Claude Desktop, Claude Code, Cursor, VS Code) ask your network questions, read-only. What it reads goes to the company that runs that AI. Needs Sixgree 2.14.0 or later. |
+| **AI assistants** (`ai-assistants`) | Lets an AI app on your computer (Claude Desktop, Claude Code, Cursor, VS Code) ask your network questions, read-only. What it reads goes to the company that runs that AI. Needs a Sixgree newer than 2.14.0: in 2.14.0 and earlier its card says Not for this version. |
 
 Install either scanner or both. With only Manual scan, every circle scan is by hand.
 
